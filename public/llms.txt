@@ -1,0 +1,7 @@
+# Muhammad Ahmed — Portfolio
+
+> Portfolio of Muhammad Ahmed, a Full-Stack Developer specializing in the MERN stack and Next.js.
+
+## Pages
+
+- [Home](/): Hero, about, skills, projects, and contact for Muhammad Ahmed.

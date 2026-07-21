@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Responsive Landing Page — Nexora",
+    "description": "A modern SaaS-style landing page with hero, services, and interactive pricing toggle.",
+    "tags": ["Next.js", "JavaScript", "CSS Modules", "Animations"],
+    "image": "/landing-page.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/02_responsive_landing_page",
+    "demo": "https://landing-nexora-seven.vercel.app",
+    "gradient": "from-cyan-400/30 via-primary/20 to-blue-500/20",
+    "size": "large"
+  },
+  {
+    "name": "Notes Management System — Noteify",
+    "description": "A full-stack notes app with JWT auth, 7 color themes, pin/unpin, search, and MongoDB database.",
+    "tags": ["Next.js", "TypeScript", "MongoDB", "NextAuth.js", "bcryptjs", "CSS Modules"],
+    "image": "/noteify.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/06_notes_management_system",
+    "demo": "https://noteify-ahmed.vercel.app",
+    "gradient": "from-primary/30 to-emerald-400/20",
+    "size": "small"
+  },
+  {
+    "name": "Movie Search Application — CineSearch",
+    "description": "Real-time movie search with TMDB API, detail pages, cast, trailer links, and load-more pagination.",
+    "tags": ["Next.js", "TypeScript", "TMDB API", "CSS Modules"],
+    "image": "/movie-search.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/07_movie_search_application",
+    "demo": "https://movie-cinesearch.vercel.app",
+    "gradient": "from-fuchsia-400/25 to-primary/20",
+    "size": "small"
+  },
+  {
+    "name": "Admin Dashboard UI — AdminPro",
+    "description": "Analytics dashboard with dark/light mode, revenue charts, orders table, and sidebar navigation.",
+    "tags": ["Next.js", "TypeScript", "Recharts", "CSS Modules"],
+    "image": "/admin-dashboard.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/08_admin_dashboard_ui",
+    "demo": "https://admin-dashboard-ahmed.vercel.app",
+    "gradient": "from-blue-400/25 to-primary/25",
+    "size": "medium"
+  },
+  {
+    "name": "Full Stack E-commerce — CoffeeVault",
+    "description": "A complete coffee brand online store with product listings, cart, Stripe payments, admin panel, and order management.",
+    "tags": ["Next.js", "TypeScript", "MongoDB", "NextAuth.js", "CSS Modules"],
+    "image": "/coffee-vault.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/11_full_stack_e-commerce_website",
+    "demo": "https://coffeevault.vercel.app",
+    "gradient": "from-amber-400/25 to-primary/20",
+    "size": "medium"
+  },
+  {
+    "name": "Chat Application using Socket.io — ChatFlow",
+    "description": "Real-time messaging app with private and group chats, online status, typing indicators, and JWT authentication.",
+    "tags": ["Next.js", "Node.js", "Socket.io", "MongoDB", "Express", "JWT"],
+    "image": "/chat-app.png",
+    "github": "https://github.com/m-ahmad-official/full-stack_web_developer_intern/tree/main/12-chat-application-using-socket.io",
+    "demo": "https://chat-socket-io-roan.vercel.app",
+    "gradient": "from-primary/25 to-cyan-400/20",
+    "size": "medium"
+  }
+]
