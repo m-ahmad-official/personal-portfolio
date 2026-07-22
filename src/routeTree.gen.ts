@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as BlogPortfolioBestPracticesRouteImport } from './routes/blog.portfolio-best-practices'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiChatRoute = ApiChatRouteImport.update({
+  id: '/api/chat',
+  path: '/api/chat',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogPortfolioBestPracticesRoute =
   BlogPortfolioBestPracticesRouteImport.update({
     id: '/blog/portfolio-best-practices',
@@ -33,30 +39,40 @@ const BlogPortfolioBestPracticesRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/api/chat': typeof ApiChatRoute
   '/blog/portfolio-best-practices': typeof BlogPortfolioBestPracticesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/api/chat': typeof ApiChatRoute
   '/blog/portfolio-best-practices': typeof BlogPortfolioBestPracticesRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/api/chat': typeof ApiChatRoute
   '/blog/portfolio-best-practices': typeof BlogPortfolioBestPracticesRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sitemap.xml' | '/blog/portfolio-best-practices'
+  fullPaths:
+    '/' | '/sitemap.xml' | '/api/chat' | '/blog/portfolio-best-practices'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sitemap.xml' | '/blog/portfolio-best-practices'
-  id: '__root__' | '/' | '/sitemap.xml' | '/blog/portfolio-best-practices'
+  to: '/' | '/sitemap.xml' | '/api/chat' | '/blog/portfolio-best-practices'
+  id:
+    | '__root__'
+    | '/'
+    | '/sitemap.xml'
+    | '/api/chat'
+    | '/blog/portfolio-best-practices'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  ApiChatRoute: typeof ApiChatRoute
   BlogPortfolioBestPracticesRoute: typeof BlogPortfolioBestPracticesRoute
 }
 
@@ -76,6 +92,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/chat': {
+      id: '/api/chat'
+      path: '/api/chat'
+      fullPath: '/api/chat'
+      preLoaderRoute: typeof ApiChatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/portfolio-best-practices': {
       id: '/blog/portfolio-best-practices'
       path: '/blog/portfolio-best-practices'
@@ -89,6 +112,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  ApiChatRoute: ApiChatRoute,
   BlogPortfolioBestPracticesRoute: BlogPortfolioBestPracticesRoute,
 }
 export const routeTree = rootRouteImport
